@@ -2,13 +2,16 @@ You can refer to our [CI file](https://github.com/ChungZH/notepanda/blob/dev/.gi
 
 你可以参考我们的 [CI 文件](https://github.com/ChungZH/notepanda/blob/dev/.github/workflows/build.yml)。
 
-**Dependencies:**
+**Required Tools**
 
-- CMake >= 3.1.0
-- Ninja
-- Qt >= 5.11 (recommendation 5.14)
-- KSyntaxHighlighting
-    - Extra CMake Modules
+- [CMake](https://cmake.org/) >= 3.1.0
+- [Ninja](https://ninja-build.org/)
+
+**Required Dependencies**
+
+- [Qt](https://www.qt.io/) >= 5.11 (recommendation 5.14)
+- [KSyntaxHighlighting](https://api.kde.org/frameworks/syntax-highlighting/html/index.html)
+    - [Extra CMake Modules](https://api.kde.org/ecm/)
 
 Notepanda uses git submodules for some of its dependencies. To make sure submodules are restored or updated, be sure to run the following prior to building:
 
