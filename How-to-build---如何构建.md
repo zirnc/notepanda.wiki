@@ -21,6 +21,17 @@ Notepanda 使用 git submodules 处理它的一些依赖关系。为了确保子
 git submodule update --init --recursive
 ```
 
+If you don't want to build KSyntaxHighlighting yourself or it’s difficult to build (especially under Windows), you can use [Craft](https://community.kde.org/Craft) - an open source meta build system and package manager. by KDE:
+
+如果你不想自己构建 KSyntaxHighlighting 或者难以构建（尤其是在 Windows 系统下），你可以使用 [Craft](https://community.kde.org/Craft) - 一个开源的元构建系统和程序包管理器。KDE 制作：
+
+```bash
+craft syntax-highlighting
+```
+Then, you can ignore the `Build ECM` and `Build KSyntaxHighlighting` sections below.
+
+然后，您可以忽略下面的 `Build ECM` 和 `Build KSyntaxHighlighting` 部分。
+
 # Linux / MacOS
 
 ```bash
@@ -51,7 +62,7 @@ cmake --install .
 
 # Windows
 
-```bash
+```powershell
 # Build ECM
 cd src/3rdparty/extra-cmake-modules
 mkdir build
